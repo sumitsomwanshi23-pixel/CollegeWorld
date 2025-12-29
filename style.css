@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:#fceed1;
+    margin: 20px;
+}
+.Department Section {
+    
+    background-color: #9df9ef;
+    border-left: 3px solid red;
+    color: #b30000;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 50px;
+}
+
+.Packages Details about MIT collage {
+    
+    background-color:lightpink;
+    border-left: 3px Solide red;
+    color: darkblack;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 50px;
+}
+.Contact {
+    
+    background-color:lightpink;
+    border-left: 3px Solide red;
+    color: darkblack;
+    padding: 50px;
+    font-size: 18px;
+    border-radius: 20px;
+
+img
+{
+height:300px;
+width:500px;
+}
